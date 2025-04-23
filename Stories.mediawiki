@@ -1,5 +1,10 @@
 Welcome to the glucorails wiki!
-* Wjth CSV draw a graph
+* Upload CSV file into GlucoseCsv
+* Increase stroke width
+* Test with large dataset
+* Remove seed for GlucoseCsv
+* Clean up data structure
+* With CSV draw a graph
   Two axes x is dates, y is glucose 
   Plot data as line graph (no data points)
   label axes
@@ -8,6 +13,3 @@ Welcome to the glucorails wiki!
 * FFT of data
 * Plots by day of week 
 * Calculate maxima and minima
-
-
-
