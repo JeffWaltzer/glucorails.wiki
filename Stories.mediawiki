@@ -13,3 +13,4 @@ Welcome to the glucorails wiki!
 * FFT of data
 * Plots by day of week 
 * Calculate maxima and minima
+* Use GCM company's API to grab data.
