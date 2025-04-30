@@ -1,5 +1,6 @@
 Welcome to the glucorails wiki!
-* Upload CSV file into GlucoseCsv
+* Remove csv fixture and seed.
+* Upload CSV file into GlucoseCsv (we still need the UI)
 * Increase stroke width
 * Test with large dataset
 * Remove seed for GlucoseCsv
