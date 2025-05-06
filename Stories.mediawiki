@@ -1,8 +1,5 @@
 Welcome to the glucorails wiki!
-* Upload CSV file into GlucoseCsv (we still need the UI)
-* Increase stroke width
 * Test with large dataset
-* Remove seed for GlucoseCsv
 * Clean up data structure
 * With CSV draw a graph
   Two axes x is dates, y is glucose 
