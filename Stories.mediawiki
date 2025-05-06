@@ -1,5 +1,4 @@
 Welcome to the glucorails wiki!
-* Remove csv fixture and seed.
 * Upload CSV file into GlucoseCsv (we still need the UI)
 * Increase stroke width
 * Test with large dataset
@@ -15,3 +14,4 @@ Welcome to the glucorails wiki!
 * Plots by day of week 
 * Calculate maxima and minima
 * Use GCM company's API to grab data.
+* Handle missing data politely.
