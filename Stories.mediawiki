@@ -1,6 +1,5 @@
 Welcome to the glucorails wiki!
-* Test with large dataset
-* Clean up data structure
+* Handle duplicate data
 * With CSV draw a graph
   Two axes x is dates, y is glucose 
   Plot data as line graph (no data points)
@@ -11,5 +10,4 @@ Welcome to the glucorails wiki!
 * Plots by day of week 
 * Calculate maxima and minima
 * Use GCM company's API to grab data.
-* Handle missing data politely.
 * Speed up uploads (can we do a bulk create?)
