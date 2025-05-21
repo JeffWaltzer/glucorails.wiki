@@ -1,13 +1,11 @@
 Welcome to the glucorails wiki!
-* Handle duplicate data
-* With CSV draw a graph
-  Two axes x is dates, y is glucose 
-  Plot data as line graph (no data points)
-  label axes
-* Have mouse over pop up value.
-* Plot median values per day.
-* FFT of data
+* Speed up uploads (can we do a bulk create?)
+* Draw axes with labels and ticks
+* Graph for only one day's data
+* Graph for date range
 * Plots by day of week 
+* Have mouse over pop up value.
+* Plot median values per hour.
+* FFT of data
 * Calculate maxima and minima
 * Use GCM company's API to grab data.
-* Speed up uploads (can we do a bulk create?)
