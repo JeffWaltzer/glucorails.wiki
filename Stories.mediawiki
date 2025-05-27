@@ -9,4 +9,4 @@ Welcome to the glucorails wiki!
 * Calculate maxima and minima
 * Use GCM company's API to grab data.
 * Speed up uploads mk 2.
-  DB updates are pretty fast now; where is all the time going.
+** DB updates are pretty fast now; where is all the time going.
