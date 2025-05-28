@@ -1,4 +1,5 @@
 Welcome to the glucorails wiki!
+* Fix aspect ratio handling
 * Draw axes with labels and ticks
 * Graph for only one day's data
 * Graph for date range
