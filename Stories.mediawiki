@@ -1,13 +1,15 @@
-Welcome to the glucorails wiki!
-* Draw axes with labels and ticks
+* Fix inversion of data.
 * Graph for only one day's data
 * Graph for date range
 * Plots by day of week 
+* Improve draw axes with labels and ticks
 * Have mouse over pop up value.
-* Plot median values per hour.
+* Plot median values per hour. (smoothed curve?)
 * FFT of data
 * Calculate maxima and minima
 * Use GCM company's API to grab data.
 * Speed up uploads mk 2.
-* Fix aspect ratio handling
 ** DB updates are pretty fast now; where is all the time going.
+* Fix aspect ratio handling
+* Have alternating background colors per time unit.
+* Draw a grid
