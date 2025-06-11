@@ -6,6 +6,7 @@
 * Plot median values per hour. (smoothed curve?)
 * Plots by day of week 
 * FFT of data
+* Smooth data
 * Calculate maxima and minima
 * Use GCM company's API to grab data.
 * Speed up uploads mk 2.
