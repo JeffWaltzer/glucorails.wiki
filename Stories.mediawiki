@@ -6,6 +6,9 @@
 ** "Nice" spacing for tick marks
 ** Down one major unit from our data for start?
 * Have mouse over pop up value.
+* Zoom to mouse selection
+* Zoom out / zoom reset
+* Next / Previous
 * Draw guide lines for maximum/minimum happy values
 * Plot median values per hour. (smoothed curve?)
 * Plots by day of week 
