@@ -1,4 +1,3 @@
-* Fix inversion of data.
 * Graph for only one day's data
 * Graph for date range
 * Plots by day of week 
