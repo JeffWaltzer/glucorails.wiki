@@ -1,9 +1,10 @@
 * Graph for only one day's data
-* Graph for date range
-* Plots by day of week 
 * Improve draw axes with labels and ticks
+* Graph for date range
 * Have mouse over pop up value.
+* Draw guide lines for maximum/minimum happy values
 * Plot median values per hour. (smoothed curve?)
+* Plots by day of week 
 * FFT of data
 * Calculate maxima and minima
 * Use GCM company's API to grab data.
