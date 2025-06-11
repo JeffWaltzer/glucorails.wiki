@@ -1,6 +1,10 @@
 * Graph for only one day's data
-* Improve draw axes with labels and ticks
 * Graph for date range
+* Improve draw axes with labels and ticks
+** Day / Hour for x axis
+** Even numbers (units of ten?) for y axis
+** "Nice" spacing for tick marks
+** Down one major unit from our data for start?
 * Have mouse over pop up value.
 * Draw guide lines for maximum/minimum happy values
 * Plot median values per hour. (smoothed curve?)
