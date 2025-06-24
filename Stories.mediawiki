@@ -5,6 +5,7 @@
 ** Even numbers (units of ten?) for y axis
 ** "Nice" spacing for tick marks
 ** Down one major unit from our data for start?
+* Draw axis tic marks and labels outside of axes, not inside.
 * Have mouse over pop up value.
 * Zoom to mouse selection
 * Zoom out / zoom reset
