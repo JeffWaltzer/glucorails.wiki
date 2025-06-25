@@ -1,4 +1,5 @@
 * Fix stroke width
+* Add button for full data range
 * Graph for date range
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
