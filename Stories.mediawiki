@@ -1,4 +1,4 @@
-* Graph for only one day's data
+* Fix stroke width
 * Graph for date range
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
