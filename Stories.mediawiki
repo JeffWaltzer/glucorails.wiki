@@ -1,8 +1,3 @@
-* Graph for date range
-* Forward and back buttons
-* Graph for week
-* Graph for month
-* Graph for year
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
 ** Even numbers (units of ten?) for y axis
@@ -10,6 +5,10 @@
 ** Down one major unit from our data for start?
 * Fix stroke width
 * Draw axis tic marks and labels outside of axes, not inside.
+* Graph for week
+* Graph for month
+* Graph for year
+* Forward and back buttons
 * Have mouse over pop up value.
 * Zoom to mouse selection
 * Zoom out / zoom reset
