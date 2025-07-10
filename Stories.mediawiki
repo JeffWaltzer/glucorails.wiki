@@ -1,5 +1,5 @@
-* Draw axis tic marks and labels outside of axes, not inside.
 * Draw guide lines for maximum/minimum happy values
+* Draw axis tic marks and labels outside of axes, not inside.
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
 ** Even numbers (units of ten?) for y axis
