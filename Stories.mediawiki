@@ -1,19 +1,17 @@
+* Draw axis tic marks and labels outside of axes, not inside.
+* Draw guide lines for maximum/minimum happy values
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
 ** Even numbers (units of ten?) for y axis
 ** "Nice" spacing for tick marks
 ** Down one major unit from our data for start?
 * Fix stroke width
-* Draw axis tic marks and labels outside of axes, not inside.
 * Graph for week
 * Graph for month
 * Graph for year
 * Forward and back buttons
 * Have mouse over pop up value.
 * Zoom to mouse selection
-* Zoom out / zoom reset
-* Next / Previous
-* Draw guide lines for maximum/minimum happy values
 * Plot median values per hour. (smoothed curve?)
 * Plots by day of week 
 * FFT of data
