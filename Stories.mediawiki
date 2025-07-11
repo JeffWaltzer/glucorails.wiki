@@ -1,5 +1,6 @@
 * Extract data container class to pass in to SvgBuilder from GraphController. Move logic into it.
 * Extract X and Y axis classes.
+* Force graph to always show upper and lower normal range lines.
 * Draw axis tic marks and labels outside of axes, not inside.
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
