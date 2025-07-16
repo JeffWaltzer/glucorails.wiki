@@ -1,4 +1,5 @@
 * Extract data container class to pass in to SvgBuilder from GraphController. Move logic into it.
+** Try a interim step of having SvgPoints inherit from GlucosePoints, fix redundant code, remove duplicate methods.
 * Extract X and Y axis classes.
 * Force graph to always show upper and lower normal range lines.
 * Draw axis tic marks and labels outside of axes, not inside.
