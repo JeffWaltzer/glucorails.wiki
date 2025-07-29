@@ -26,3 +26,4 @@
 * Have alternating background colors per time unit.
 * Draw a grid
 * See if we can get code coverage stats on .erb files
+* Make "Upload CSV" a button instead of a link.
