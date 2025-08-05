@@ -1,10 +1,10 @@
+* Force graph to always show upper and lower normal range lines.
 * Draw axis tic marks and labels outside of axes, not inside.
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
 ** Even numbers (units of ten?) for y axis
 ** "Nice" spacing for tick marks
 ** Down one major unit from our data for start?
-* Force graph to always show upper and lower normal range lines.
 * Fix stroke width
 * Make "Upload CSV" a button instead of a link.
 * Forward and back buttons
