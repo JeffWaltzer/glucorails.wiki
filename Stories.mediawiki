@@ -27,3 +27,4 @@
 * See if we can get code coverage stats on .erb files
 * Make "Upload CSV" a button instead of a link.
 * Extract stylesheets; we have lots of inline style.
+* User can specify high and low healthy sugar values
