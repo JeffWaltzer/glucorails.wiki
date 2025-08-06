@@ -1,4 +1,4 @@
-* Force graph to always show upper and lower normal range lines.
+* Move healthy range constants to GlucosePoints
 * Draw axis tic marks and labels outside of axes, not inside.
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
@@ -7,7 +7,7 @@
 ** Down one major unit from our data for start?
 * Fix stroke width
 * Make "Upload CSV" a button instead of a link.
-* Forward and back buttons
+* Forward and back buttons (move one graph-width in time)
 * Have mouse over pop up value.
 * Zoom to mouse selection
 * Graph for week
