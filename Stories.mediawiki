@@ -1,4 +1,3 @@
-* Move healthy range constants to GlucosePoints
 * Draw axis tic marks and labels outside of axes, not inside.
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
