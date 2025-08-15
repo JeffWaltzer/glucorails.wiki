@@ -1,4 +1,3 @@
-* Draw axis tic marks and labels outside of axes, not inside.
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
 ** Even numbers (units of ten?) for y axis
@@ -12,18 +11,17 @@
 * Graph for week
 * Graph for month
 * Graph for year
-* Plot median values per hour. (smoothed curve?)
-* Plots by day of week 
 * FFT of data
+* Plot median values per hour. (smoothed curve?)
 * Smooth data
+* Plots by day of week 
 * Calculate maxima and minima
-* Use GCM company's API to grab data.
-* Speed up uploads mk 2.
-** DB updates are pretty fast now; where is all the time going.
+* Use GCM company's API to grab data. (Check if possible)
 * Fix aspect ratio handling
 * Have alternating background colors per time unit.
 * Draw a grid
 * See if we can get code coverage stats on .erb files
-* Make "Upload CSV" a button instead of a link.
 * Extract stylesheets; we have lots of inline style.
 * User can specify high and low healthy sugar values
+* Speed up uploads mk 2.
+** DB updates are pretty fast now; where is all the time going.
