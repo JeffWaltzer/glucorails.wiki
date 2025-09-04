@@ -1,4 +1,3 @@
-* Extract scaling code to a utility class (criterion: No more magic numbers hard-coded).
 * Scatter plot
 * Improve draw axes with labels and ticks
 ** Day / Hour for x axis
